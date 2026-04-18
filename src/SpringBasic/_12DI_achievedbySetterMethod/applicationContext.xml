@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean class="SpringBasic._12DI_achievedbySetterMethod.student"  id = "stuObj">
+    	<property name="name" value = "Asgar"/>
+    	<property name="roll" value = "39"/>
+    	<property name="Address" ref = "addObj"/>     <!-- He we use "ref" beacuse that is an refrence variable not a value -->   
+    </bean>
+    
+    <bean class="SpringBasic._12DI_achievedbySetterMethod.Address"  id = "addObj">
+    	<property name="houseNo" value = "46"/>
+    	<property name="city" value = "Bhopal"/>
+    	<property name="pincode" value = "462022"/>       
+    </bean>
+
+</beans>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<!-- All things are same as normal constructor some changes like index, and type is new here 
+
+Any value can store be store in String but not string value can be store in other data type, due to that when you passes 
+argument on other index, if reciver is String then no problem otherwise same data type is required to store 
+
+readblity of constructor-arg tag is not good as compare to property tag
+-->
+
+
+
+    <bean class="SpringBasic._11propertyInitializationUsingConstructor.student"   id = "stuObj"> 
+      	<constructor-arg value="Asgar"/>
+      	<constructor-arg value="54"></constructor-arg>  
+      	<constructor-arg value="5.645"/>	
+    </bean>
+     
+     
+      <!--  if we want to send argument on other index then index attribute is used
+      <bean class="SpringBasic._11propertyInitializationUsingConstructor.student"   id = "stuObj"> 
+      	<constructor-arg value="25"/>
+      	<constructor-arg value="Asgar" index="0"></constructor-arg>  
+      	<constructor-arg value="45.343"/>    	    	
+    </bean>
+    -->
+    
+    <!-- again it used when argument passes on other index, solve it by specifying type of argument
+    <bean class="SpringBasic._11propertyInitializationUsingConstructor.student"   id = "stuObj"> 
+      	<constructor-arg value="25" type="int"/>
+      	<constructor-arg value="Asgar" ></constructor-arg>  
+      	<constructor-arg value="45.343"/>    	    	
+    </bean>
+    -->
+    
+    
+    
+    
+
+</beans>

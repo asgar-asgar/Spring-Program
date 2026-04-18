@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean class="SpringBasic._8List_Map_StaticDataInsertion.student" id = "stuObj">
+        <property name="name" value="Asgar" />
+        <property name="marks" value="43" />
+
+        <property name="sub">
+            <list>
+                <value>ML</value>
+                <value>compiler</value>
+                <value>cn</value>
+            </list>
+        </property>
+
+
+        <property name="subMarks">
+            <map>
+                <entry key="c" value="70"></entry>
+                <entry key="C++" value="40"></entry>
+                <entry key="java" value="90"></entry>
+
+            </map>
+        </property>
+
+    </bean>
+
+</beans>

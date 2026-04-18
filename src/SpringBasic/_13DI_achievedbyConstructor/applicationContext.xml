@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   
+    <bean class="SpringBasic._13DI_achievedbyConstructor.Address"  id = "addObj">
+    	<constructor-arg value ="46" />  
+    	<constructor-arg value ="Bhopal" />  
+    	<constructor-arg value ="4620" />       
+    </bean>
+    
+     <bean class="SpringBasic._13DI_achievedbyConstructor.student"  id = "stuObj">
+    	<constructor-arg value ="Asgar" />    
+    	<constructor-arg value ="39" />  
+    	<constructor-arg ref ="addObj" />  
+    </bean>
+    
+
+</beans>
